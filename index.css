@@ -1,0 +1,96 @@
+.flex{
+    display: flex;
+    border: 1px solid red;
+}
+.h-400{
+    height: 400px;
+}
+.flex-row-reverse{
+    flex-direction: row-reverse;
+}
+.justify-start{
+    justify-content: start;
+}
+.justify-center{
+    justify-content: center;
+}
+.justify-end{
+    justify-content: end;
+}
+.justify-between{
+    justify-content: space-between;
+}
+.items-start{
+    align-items: start;
+}
+.items-center{
+    align-items: center;
+}
+.items-end{
+    align-items: end;
+}
+
+
+.caixa1{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+.caixa2{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+}
+
+.caixa3{
+    width: 90px;
+    height: 90px;
+    background-color: blue;
+}
+.caixa4{
+    width: 90px;
+    height: 90px;
+    background-color: yellow;
+}
+
+*{
+    margin: 0;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 60px;
+
+    & img{
+        height: 80px;
+    }
+    & div{
+        display: flex;
+        gap: 30px;
+        & a{
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    }
+}
+
+.redes{
+    background-color: #e8e8e8;
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 60px;
+    align-items: center;
+    & div{
+        display: flex;
+        gap: 30px;
+        & a{
+            font-size: 11px;
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    }
+}
